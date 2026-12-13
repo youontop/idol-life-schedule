@@ -1,0 +1,1 @@
+# idol-life-schedule
