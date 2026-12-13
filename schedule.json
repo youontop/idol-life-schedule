@@ -1,9 +1,29 @@
 {
   "updated": "2026-12-13",
   "events": [
-    {"date": "2026-12-15", "title": "iLiVE! TOUR OSAKA", "venue": "Zepp Namba"},
-    {"date": "2026-12-16", "title": "大阪HEROINES 2MAN LIVE『七転八騒』", "venue": "梅田クラブクアトロ"},
-    {"date": "2026-12-25", "title": "HEROINES X'mas 2026 DAY2", "venue": "Kanadevia Hall"},
-    {"date": "2026-12-28", "title": "『プラ祭超年末SP!!~最終日~』", "venue": "梅田amHALL"}
+    {
+      "date": "2026-12-15",
+      "title": "iLiVE! TOUR OSAKA",
+      "venue": "Zepp Namba",
+      "url": "https://ticketdive.com/event/iLiVE1215"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "大阪HEROINES 2MAN LIVE『七転八騒』",
+      "venue": "梅田クラブクアトロ",
+      "url": "https://ticketdive.com/event/nanakoronanino261216"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "HEROINES X'mas 2026 DAY2",
+      "venue": "Kanadevia Hall",
+      "url": "https://ticketdive.com/event/HEROINES-Xmas-26122425"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "『プラ祭超年末SP!!~最終日~』",
+      "venue": "梅田amHALL",
+      "url": "https://ticketdive.com/event/plasai_1228DAY3"
+    }
   ]
 }
