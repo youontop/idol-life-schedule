@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
-    {
-      "date": "2026-12-16",
-      "title": "『七転八騒』@梅田クラブクアトロ",
-      "venue": "梅田クラブクアトロ",
-      "url": "https://ticketdive.com/event/nanakoronanino261216"
-    },
     {
       "date": "2026-12-25",
       "title": "HEROINES X’mas 2026 DAY2 @Kanadevia Hall",
@@ -15,9 +9,24 @@
     },
     {
       "date": "2026-12-28",
-      "title": "『プラ祭超年末SP!!~最終日~』📍 梅田amHALL",
+      "title": "プラ祭超年末SP!!~最終日~ 📍梅田amHALL",
       "venue": "梅田amHALL",
       "url": "https://ticketdive.com/event/plasai_1228DAY3"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "リリースイベント＠セブンパーク天美",
+      "venue": "セブンパーク天美"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "あいす生誕祭2027 ＠幕張メッセ イベントホール",
+      "venue": "幕張メッセ イベントホール"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "あいす生誕祭2027(後夜祭)＠幕張メッセ イベントホール",
+      "venue": "幕張メッセ イベントホール"
     }
   ]
 }
